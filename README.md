@@ -1,7 +1,6 @@
-cat > README.md << 'EOF'
 # Study Group Finder
 
-A small web API to create and list study groups.
+A small web API to create and list study groups (work in progress).
 
 **Built with:** Python, FastAPI, SQLModel, SQLite, pytest
 
@@ -21,6 +20,5 @@ Then open http://127.0.0.1:8000/docs
 ## Planned
 
 - Join groups and login
-- React frontend
+- PostgreSQL and React frontend
 - Docker and GitHub Actions
-EOF
